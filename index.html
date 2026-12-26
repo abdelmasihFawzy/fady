@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3c4632">
+  <title>دعوة زفاف فادي ومارينا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <!-- شاشة الفتح: بوابة ملكية مزدوجة -->
+  <section class="gate-screen" id="gateScreen" aria-label="افتح دعوة زفاف فادي ومارينا">
+    <div class="gate-panel gate-right">
+      <div class="gate-ornament">❧</div>
+    </div>
+    <div class="gate-panel gate-left">
+      <div class="gate-ornament">❧</div>
+    </div>
+
+    <div class="gate-center" id="gateTrigger">
+      <div class="gate-crest">
+        <span class="crest-letters">F &amp; M</span>
+        <span class="crest-date">28 . 01 . 2027</span>
+      </div>
+      <p class="gate-subtitle">دعوة زفاف فادي ومارينا</p>
+      <button type="button" class="gate-btn" id="openGateBtn">
+        <span>افتح الدعوة</span>
+        <i aria-hidden="true">✦</i>
+      </button>
+    </div>
+  </section>
+
+  <!-- محتوى الدعوة الرئيسي -->
+  <main class="invitation hidden" id="invitation">
+    <div class="topline">
+      <span>دعوة زفاف</span>
+      <span class="gold-dot">✦</span>
+      <span>بكل الحب والامتنان</span>
+    </div>
+
+    <section class="hero">
+      <div class="leaf-ornament">❦</div>
+      <p class="eyebrow">يوم نبدأ فيه حكاية العمر</p>
+      <h2><span>فادي</span><i>&amp;</i><span>مارينا</span></h2>
+      <p class="english-names">F A D Y &nbsp;&amp;&nbsp; M A R I N A</p>
+      <div class="gold-line"><span>✦</span></div>
+      <p class="intro">بكل الحب والفرح، يسعدنا دعوتكم<br>لمشاركتنا أجمل يوم في حياتنا</p>
+    </section>
+
+    <section class="couple-photo-section" aria-label="صورة فادي ومارينا">
+      <div class="photo-arch">
+        <img src="couple-photo.jpg" alt="فادي ومارينا معًا" class="couple-photo">
+      </div>
+      <p class="photo-caption">بداية حكاية… وعمر من الحب</p>
+    </section>
+
+    <section class="details">
+      <div class="detail">
+        <span class="detail-icon">✧</span>
+        <span class="detail-label">اليوم والتاريخ</span>
+        <strong>الخميس</strong>
+        <span>28 يناير 2027</span>
+      </div>
+      <div class="detail">
+        <span class="detail-icon">◷</span>
+        <span class="detail-label">الميعاد</span>
+        <strong>6:00 مساءً</strong>
+        <span>السادسة مساءً</span>
+      </div>
+      <div class="detail location">
+        <span class="detail-icon">⌖</span>
+        <span class="detail-label">المكان</span>
+        <strong>كنيسة الشهيد العظيم مارجرجس</strong>
+        <span>مركز ناصر</span>
+        <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=كنيسة+الشهيد+العظيم+مارجرجس+مركز+ناصر">عرض الموقع على الخريطة ↗</a>
+      </div>
+    </section>
+
+    <section class="countdown-section">
+      <p class="eyebrow">ننتظر اليوم بكل شوق</p>
+      <h3>باقي على فرحتنا</h3>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div><strong id="days">--</strong><span>يوم</span></div>
+        <div><strong id="hours">--</strong><span>ساعة</span></div>
+        <div><strong id="minutes">--</strong><span>دقيقة</span></div>
+        <div><strong id="seconds">--</strong><span>ثانية</span></div>
+      </div>
+    </section>
+
+    <section class="verse">
+      <div class="quote-mark">“</div>
+      <p>«مِنْ أَجْلِ هذَا يَتْرُكُ الرَّجُلُ أَبَاهُ وَأُمَّهُ وَيَلْتَصِقُ بِامْرَأَتِهِ، وَيَكُونُ الاثْنَانِ جَسَدًا وَاحِدًا»</p>
+      <span>إنجيل متى 19: 5</span>
+    </section>
+
+    <section class="closing">
+      <div class="small-flourish">✧ ❦ ✧</div>
+      <p>وجودكم يكمّل فرحتنا،<br>ومستنيينكم تشاركونا أجمل بداية لحكايتنا.</p>
+      <strong>فادي &amp; مارينا</strong>
+      <span class="heart">♥</span>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="action-btn" id="musicToggle" aria-label="تشغيل أو إيقاف الموسيقى">
+        <span id="musicIcon">♫</span><span id="musicText">تشغيل الموسيقى</span>
+      </button>
+      <button type="button" class="action-btn secondary" id="shareBtn">مشاركة / نسخ الرابط</button>
+    </div>
+    <p class="status-msg" id="statusMsg" role="status" aria-live="polite"></p>
+    <audio id="weddingMusic" src="music.mp3" preload="metadata" loop></audio>
+    <footer>بكل الحب… في انتظاركم</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
